@@ -1,6 +1,7 @@
 * **DATA INITIALIZATION**
 
 Use of petroleum: LABEL PATCP/PATCB
+
 Use of renewable energy:
 1. wind: 0
 2. solar: 0
