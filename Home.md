@@ -10,3 +10,5 @@ Use of renewable energy:
 5. geothermal: 0
 6. ocean/tide: NO SUCH LABEL
 7. hydrogen and fuel cell: NO SUCH LABEL
+
+Based on the current inspection of data, we probably perform time series to biomass and hydroelectric respectively. 
