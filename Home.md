@@ -1,11 +1,11 @@
 **DATA INITIALIZATION**
 
-Use of petroleum: LABEL PATCP/PATCB
+Use of petroleum: LABEL PATCP/PATCB. WE USE PATCB.
 
 Use of renewable energy:
 1. wind: 0
 2. solar: 0
-3. hydroelectric: YES, HYTCP/HYTCB
+3. hydroelectric: YES, HYTCP/HYTCB. WE USE HYTCB.
 4. biomass: YES, BMTCB
 5. geothermal: 0
 6. ocean/tide: NO SUCH LABEL
